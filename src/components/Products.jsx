@@ -28,7 +28,12 @@ const Products = () => {
                 whileHover={{ y: -15 }}
                 className="bg-white p-8 rounded-xl shadow-lg text-center hover:shadow-2xl transition"
               >
-                <img src={p.img} alt={p.name} className="w-32 mx-auto mb-6" />
+                <img
+                  loading="lazy"
+                  src={p.img}
+                  alt={p.name}
+                  className="w-32 mx-auto mb-6"
+                />
                 <h4 className="text-xl font-semibold mb-4 uppercase">
                   {p.name}
                 </h4>

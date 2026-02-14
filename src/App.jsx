@@ -1,4 +1,4 @@
-import Header from "./components/Header";
+import Header from "./components/Header.jsx";
 import Hero from "./components/Hero";
 import About from "./components/About";
 import Products from "./components/Products";

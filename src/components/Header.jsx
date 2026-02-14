@@ -27,6 +27,7 @@ const Header = () => {
         </nav>
 
         <button
+          name="menu"
           onClick={() => setOpen(!open)}
           className="group md:hidden flex flex-col gap-1 cursor-pointer"
         >
